@@ -1,0 +1,12 @@
+/* Dynamic colors from wallpaper - generated automatically */
+* {
+    background:       #0d0f1a;
+    background-alt:   #141729;
+    foreground:       #cdd6f4;
+    selected:         #3ff0ff;
+    accent:           #4dd9ff;
+    urgent:           #f7768e;
+    active:           #7aa2f7;
+    dominant:         #4dd9ff;
+    dominant-dark:    #07182B;
+}

@@ -1,0 +1,9 @@
+@define-color background       #0d0f1a;
+@define-color background-alt   #141729;
+@define-color foreground       #cdd6f4;
+@define-color selected         #5bfbff;
+@define-color accent           #52e4ff;
+@define-color urgent           #f7768e;
+@define-color active           #7aa2f7;
+@define-color dominant         #52e4ff;
+@define-color dominant_dark    #0F1828;
